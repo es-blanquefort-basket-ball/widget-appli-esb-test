@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>ES Blanquefort Basket</title>
+
+  <!-- Icône écran d'accueil / PWA légère -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="logo.png">
+  <meta name="theme-color" content="#0b3d2e">
+
+  <style>
+    :root{
+      --green:#0b3d2e;
+      --green2:#145a40;
+      --white:#ffffff;
+      --soft:#eef7f1;
+      --text:#10231b;
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family:Arial, sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(255,255,255,.20), transparent 35%),
+        linear-gradient(135deg, var(--green), #03130d);
+      color:var(--white);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+
+    .app-card{
+      width:100%;
+      max-width:420px;
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.18);
+      border-radius:28px;
+      padding:26px;
+      text-align:center;
+      box-shadow:0 24px 60px rgba(0,0,0,.35);
+      backdrop-filter:blur(14px);
+    }
+
+    .logo{
+      width:142px;
+      height:142px;
+      object-fit:cover;
+      border-radius:34px;
+      background:white;
+      padding:8px;
+      box-shadow:0 14px 34px rgba(0,0,0,.35);
+      margin-bottom:18px;
+    }
+
+    h1{
+      margin:0 0 8px;
+      font-size:28px;
+      line-height:1.1;
+    }
+
+    p{
+      margin:0 auto 22px;
+      opacity:.88;
+      line-height:1.45;
+      max-width:320px;
+    }
+
+    .button{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:100%;
+      min-height:54px;
+      border-radius:18px;
+      background:var(--white);
+      color:var(--green);
+      font-weight:800;
+      text-decoration:none;
+      box-shadow:0 12px 28px rgba(0,0,0,.28);
+    }
+
+    .note{
+      margin-top:18px;
+      font-size:13px;
+      opacity:.78;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="app-card">
+    <img src="logo.png" alt="Logo ES Blanquefort Basket" class="logo">
+
+    <h1>ES Blanquefort Basket</h1>
+    <p>Accès rapide à l’application club depuis ton téléphone ou ton ordinateur.</p>
+
+    <!-- Remplacer le href ci-dessous par le vrai lien de ton application si besoin -->
+    <a class="button" href="./index.html">Ouvrir l’application</a>
+
+    <div class="note">
+      Sur mobile : ouvrir cette page, puis “Ajouter à l’écran d’accueil”.
+    </div>
+  </main>
+</body>
+</html>
